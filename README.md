@@ -12,3 +12,6 @@ notes and study materials for M.Tech Semester 1.
 3. Knowledge Discovery
 
 Semester-1/Advanced-Data-Structures/README.md
+Semester-1/Cloud-Computing-and-Allied-Technologies/README.md
+Semester-1/Knowledge-Discovery/README.md
+Semester-1/Skill-Lab/README.md
