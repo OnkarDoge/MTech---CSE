@@ -10,3 +10,5 @@ notes and study materials for M.Tech Semester 1.
 1. Advanced Data Structures
 2. Cloud Computing and Allied Technologies
 3. Knowledge Discovery
+
+Semester-1/Advanced-Data-Structures/README.md
